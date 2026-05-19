@@ -1,5 +1,10 @@
 # Changelog
 
+## 19/05/2026 @ 21:20:00 IST
+
+### Changed
+- **Unified Global 100 Skills Pruning**: Unified both custom and pre-installed skills to exactly 100 skills overall in the IDE. Pruned the local workspace `skills` folder to 82 custom skills, updated `custom-skills/plugin.json`, and deleted 18 pre-installed/third-party skills that were determined to be least useful (particularly niche bioinformatics databases under the `science` plugin).
+
 ## 19/05/2026 @ 21:13:00 IST
 
 ### Removed
