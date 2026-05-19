@@ -1,5 +1,10 @@
 # Changelog
 
+## 19/05/2026 @ 21:13:00 IST
+
+### Removed
+- **Further pruned skills catalog**: Deleted 51 intermediate skill directories to reduce total active skills down to exactly 100 (99 top-ranked skills + [antigravity-skill-orchestrator](file:///Users/zach/Desktop/skills/antigravity-skill-orchestrator)) to prevent skill overloading.
+
 ## 19/05/2026 @ 21:11:00 IST
 
 ### Added
